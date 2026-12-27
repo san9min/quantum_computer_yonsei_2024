@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qclab"
+version = "0.1.0"
+description = "Quantum computing concepts and algorithms, implemented with Qiskit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "rustworkx",
+    "qiskit[visualization]>=2.1",
+    "qiskit-aer>=0.17",
+]
+
+[project.optional-dependencies]
+hardware = ["qiskit-ibm-runtime>=0.40"]
+dev = ["pytest", "ruff", "jupyter"]
+
+[project.scripts]
+qclab = "qclab.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
