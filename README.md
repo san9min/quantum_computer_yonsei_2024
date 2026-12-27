@@ -329,6 +329,7 @@ Real devices are noisy, so expect a few wrong Grover outcomes and CHSH values th
 │   └── __main__.py        # command line interface
 ├── notebooks/             # one executed walkthrough per topic
 ├── coursework/            # original 2024 notebooks (Qiskit 1.x), kept for reference
+├── ibm_tutorials/         # IBM Quantum tutorials run during the course (see its README)
 ├── scripts/               # regenerates the figures in assets/
 └── tests/                 # compares every experiment with theory
 ```
