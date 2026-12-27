@@ -33,6 +33,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["coursework"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

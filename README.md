@@ -328,6 +328,7 @@ Real devices are noisy, so expect a few wrong Grover outcomes and CHSH values th
 │   ├── qaoa.py            # 5. QAOA for Max-Cut
 │   └── __main__.py        # command line interface
 ├── notebooks/             # one executed walkthrough per topic
+├── coursework/            # original 2024 notebooks (Qiskit 1.x), kept for reference
 ├── scripts/               # regenerates the figures in assets/
 └── tests/                 # compares every experiment with theory
 ```
